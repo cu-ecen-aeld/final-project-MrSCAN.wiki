@@ -18,7 +18,7 @@ Integration of deep learning either in c or Python into yocto project.
 
 # Source Code Organization
 
-Yocto Repository will be hosted at [[TBD]](https://github.com/cu-ecen-aeld/final-project-MrSCAN)
+Yocto Repository will be hosted at [[final-project-MrSCAN]](https://github.com/cu-ecen-aeld/final-project-MrSCAN)
 
 Face verification and access code will be hosted in in a repository at [TBD]
 
