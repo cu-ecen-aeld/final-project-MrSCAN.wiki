@@ -22,4 +22,7 @@ Yocto Repository will be hosted at [final-project-MrSCAN](https://github.com/cu-
 
 Face verification and access code will be hosted in in a repository at [TBD]
 
+# Schedule Page
+
+[Schedule Page](https://github.com/users/MrSCAN/projects/5)
 
